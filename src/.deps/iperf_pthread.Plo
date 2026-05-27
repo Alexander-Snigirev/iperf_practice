@@ -1,0 +1,4 @@
+iperf_pthread.lo: iperf_pthread.c /usr/include/stdc-predef.h \
+ iperf_config.h
+/usr/include/stdc-predef.h:
+iperf_config.h:
